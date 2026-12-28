@@ -203,8 +203,9 @@ stages:
             random_seed: 42
             flavor: "umap"
 
-  # CLUST: Leiden at two resolutions and two seeds. The second seed gives the
-  # baseline for Q2: how much do clusterings differ by chance alone?
+  # CLUST: Leiden at two resolutions and five seeds. Pairs of clusterings that
+  # differ only in the seed give the baseline for Q2: how much do clusterings
+  # differ by chance alone?
   - id: CLUST
     inputs:
       - neighbors_h5

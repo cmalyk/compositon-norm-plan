@@ -185,6 +185,9 @@ stages:
       random_seed:
       - 42
       - 43
+      - 44
+      - 45
+      - 46
 - id: CLUST_M
   inputs:
   - clusters_tsv
